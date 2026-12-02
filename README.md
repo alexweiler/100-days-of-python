@@ -1,7 +1,7 @@
 # 100-days-of-python
 My journey through Angela Yu's 100 Days of Code: The Complete Python Pro Bootcamp. Daily exercises, projects, and notes documenting my progression in Python programming.
 
-## Abouut this repository
+## About this repository
 
 This repository documents my  progressioion in Python programming through daily exercises, projects, and independent practice.
 
